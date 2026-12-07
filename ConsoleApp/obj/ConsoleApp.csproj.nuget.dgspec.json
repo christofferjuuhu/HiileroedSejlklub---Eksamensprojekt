@@ -1,15 +1,15 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Zealand\\Eksamensprojekt\\ConsoleApp\\ConsoleApp.csproj": {}
+    "C:\\Zealand\\EksamensProjekt\\ConsoleApp\\ConsoleApp.csproj": {}
   },
   "projects": {
-    "C:\\Zealand\\Eksamensprojekt\\ConsoleApp\\ConsoleApp.csproj": {
+    "C:\\Zealand\\EksamensProjekt\\ConsoleApp\\ConsoleApp.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Zealand\\Eksamensprojekt\\ConsoleApp\\ConsoleApp.csproj",
+        "projectUniqueName": "C:\\Zealand\\EksamensProjekt\\ConsoleApp\\ConsoleApp.csproj",
         "projectName": "ConsoleApp",
-        "projectPath": "C:\\Zealand\\Eksamensprojekt\\ConsoleApp\\ConsoleApp.csproj",
+        "projectPath": "C:\\Zealand\\EksamensProjekt\\ConsoleApp\\ConsoleApp.csproj",
         "packagesPath": "C:\\Users\\Chris\\.nuget\\packages\\",
         "outputPath": "C:\\Zealand\\Eksamensprojekt\\ConsoleApp\\obj\\",
         "projectStyle": "PackageReference",

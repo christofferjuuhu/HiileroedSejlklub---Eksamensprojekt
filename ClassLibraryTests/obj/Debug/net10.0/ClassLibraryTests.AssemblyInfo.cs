@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ClassLibraryTests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a26e95f46f62c8d4126e0190db4d3fbbd07ae02b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f3ba216b73a68a33ce011d95aab2dcaec6919674")]
 [assembly: System.Reflection.AssemblyProductAttribute("ClassLibraryTests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ClassLibraryTests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

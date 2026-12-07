@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "gLbh9M52C5E=",
+  "dgSpecHash": "QAAVJSDxR+0=",
   "success": true,
-  "projectFilePath": "C:\\Zealand\\Eksamensprojekt\\ClassLibraryTests\\ClassLibraryTests.csproj",
+  "projectFilePath": "C:\\Zealand\\EksamensProjekt\\ClassLibraryTests\\ClassLibraryTests.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Chris\\.nuget\\packages\\microsoft.applicationinsights\\2.23.0\\microsoft.applicationinsights.2.23.0.nupkg.sha512",
     "C:\\Users\\Chris\\.nuget\\packages\\microsoft.codecoverage\\18.0.1\\microsoft.codecoverage.18.0.1.nupkg.sha512",

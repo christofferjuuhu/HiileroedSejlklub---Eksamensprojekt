@@ -1,15 +1,15 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Zealand\\Eksamensprojekt\\ClassLibraryTests\\ClassLibraryTests.csproj": {}
+    "C:\\Zealand\\EksamensProjekt\\ClassLibraryTests\\ClassLibraryTests.csproj": {}
   },
   "projects": {
-    "C:\\Zealand\\Eksamensprojekt\\ClassLibraryTests\\ClassLibraryTests.csproj": {
+    "C:\\Zealand\\EksamensProjekt\\ClassLibraryTests\\ClassLibraryTests.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Zealand\\Eksamensprojekt\\ClassLibraryTests\\ClassLibraryTests.csproj",
+        "projectUniqueName": "C:\\Zealand\\EksamensProjekt\\ClassLibraryTests\\ClassLibraryTests.csproj",
         "projectName": "ClassLibraryTests",
-        "projectPath": "C:\\Zealand\\Eksamensprojekt\\ClassLibraryTests\\ClassLibraryTests.csproj",
+        "projectPath": "C:\\Zealand\\EksamensProjekt\\ClassLibraryTests\\ClassLibraryTests.csproj",
         "packagesPath": "C:\\Users\\Chris\\.nuget\\packages\\",
         "outputPath": "C:\\Zealand\\Eksamensprojekt\\ClassLibraryTests\\obj\\",
         "projectStyle": "PackageReference",
