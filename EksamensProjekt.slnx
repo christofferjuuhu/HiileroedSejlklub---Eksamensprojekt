@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ClassLibrary/ClassLibrary.csproj" />
+  <Project Path="ClassLibraryTests/ClassLibraryTests.csproj" />
+  <Project Path="ConsoleApp/ConsoleApp.csproj" />
+</Solution>

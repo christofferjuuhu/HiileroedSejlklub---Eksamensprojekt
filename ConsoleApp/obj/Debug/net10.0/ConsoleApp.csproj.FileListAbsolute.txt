@@ -1,0 +1,15 @@
+C:\Zealand\Eksamensprojekt\ConsoleApp\bin\Debug\net10.0\ConsoleApp.exe
+C:\Zealand\Eksamensprojekt\ConsoleApp\bin\Debug\net10.0\ConsoleApp.deps.json
+C:\Zealand\Eksamensprojekt\ConsoleApp\bin\Debug\net10.0\ConsoleApp.runtimeconfig.json
+C:\Zealand\Eksamensprojekt\ConsoleApp\bin\Debug\net10.0\ConsoleApp.dll
+C:\Zealand\Eksamensprojekt\ConsoleApp\bin\Debug\net10.0\ConsoleApp.pdb
+C:\Zealand\Eksamensprojekt\ConsoleApp\obj\Debug\net10.0\ConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Zealand\Eksamensprojekt\ConsoleApp\obj\Debug\net10.0\ConsoleApp.AssemblyInfoInputs.cache
+C:\Zealand\Eksamensprojekt\ConsoleApp\obj\Debug\net10.0\ConsoleApp.AssemblyInfo.cs
+C:\Zealand\Eksamensprojekt\ConsoleApp\obj\Debug\net10.0\ConsoleApp.csproj.CoreCompileInputs.cache
+C:\Zealand\Eksamensprojekt\ConsoleApp\obj\Debug\net10.0\ConsoleApp.sourcelink.json
+C:\Zealand\Eksamensprojekt\ConsoleApp\obj\Debug\net10.0\ConsoleApp.dll
+C:\Zealand\Eksamensprojekt\ConsoleApp\obj\Debug\net10.0\refint\ConsoleApp.dll
+C:\Zealand\Eksamensprojekt\ConsoleApp\obj\Debug\net10.0\ConsoleApp.pdb
+C:\Zealand\Eksamensprojekt\ConsoleApp\obj\Debug\net10.0\ConsoleApp.genruntimeconfig.cache
+C:\Zealand\Eksamensprojekt\ConsoleApp\obj\Debug\net10.0\ref\ConsoleApp.dll
