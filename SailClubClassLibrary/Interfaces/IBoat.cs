@@ -6,6 +6,6 @@ namespace SailClubClassLibrary.Interfaces
 {
     public interface IBoat
     {
-
+       
     }
 }
