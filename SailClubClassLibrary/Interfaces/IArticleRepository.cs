@@ -4,7 +4,12 @@ using System.Text;
 
 namespace SailClubClassLibrary.Interfaces
 {
-    internal interface IArticleRepository
+    public interface IArticleRepository
     {
+        #region Methods
+        public void AddArticle(IArticle article);
+        public void RemoveArticle(IArticle article);
+        public void UpdateArticle(IArticle article);
+        #endregion
     }
 }
