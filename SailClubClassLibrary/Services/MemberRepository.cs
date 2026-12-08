@@ -1,4 +1,5 @@
 ﻿using SailClubClassLibrary.Interfaces;
+using SailClubClassLibrary.Exceptions;
 using System;
 using System.Collections.Generic;
 using System.Text;
@@ -10,8 +11,24 @@ namespace SailClubClassLibrary.Services
         #region Instance Fields
         private List<IMember> _members = new List<IMember>();
         #endregion
+
+        #region Properties
+        public int Count { get { return _members.Count; } }
+        #endregion
+
+        #region Methods
         public void AddMember(IMember member)
         {
+            foreach (IMember m in _members)
+            {
+                if (m.Name == member.Name &&
+                    m.EmailAddress == member.EmailAddress &&
+                    m.PhoneNumber == member.PhoneNumber
+                    )
+                {
+                    throw new DuplicateMemberException("Member attempted to be added is a duplicate");
+                }
+            }
             _members.Add(member);
         }
 
@@ -19,5 +36,7 @@ namespace SailClubClassLibrary.Services
         {
             _members.Remove(member);
         }
+
+        #endregion
     }
 }
