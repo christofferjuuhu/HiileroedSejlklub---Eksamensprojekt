@@ -4,7 +4,11 @@ using System.Text;
 
 namespace SailClubClassLibrary.Interfaces
 {
-    internal interface IArticle
+    public interface IArticle
     {
+        
+        #region constructor
+        public void Article(string author, string title, string text, DateTime creationdate);
+        #endregion
     }
 }
