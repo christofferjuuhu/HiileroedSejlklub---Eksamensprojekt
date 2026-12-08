@@ -4,7 +4,7 @@ using System.Text;
 
 namespace SailClubClassLibrary.Interfaces
 {
-    internal interface IBooking
+    public interface IBooking
     {
     }
 }

@@ -4,7 +4,12 @@ using System.Text;
 
 namespace SailClubClassLibrary.Interfaces
 {
-    internal interface IEventRepository
+    public interface IEventRepository
     {
+        #region Methods
+        public void AddEvent(IEvent ievent);
+        public void SignUpForEvent(IMember member, IEvent ievent);
+        public void DeleteEvent(IEvent ievent);
+        #endregion
     }
 }

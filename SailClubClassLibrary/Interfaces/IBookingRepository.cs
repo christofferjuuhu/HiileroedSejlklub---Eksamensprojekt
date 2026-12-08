@@ -4,7 +4,12 @@ using System.Text;
 
 namespace SailClubClassLibrary.Interfaces
 {
-    internal interface IBookingRepository
+    public interface IBookingRepository
     {
+        #region Methods
+        public void CreateBooking(DateTime timeAndDay, IBoat boat);
+        public void DeleteBooking(IBooking booking);
+        public void ChangeBooking(IBooking oldBooking, DateTime newTimeAndDay, IBoat newBoat);
+        #endregion
     }
 }

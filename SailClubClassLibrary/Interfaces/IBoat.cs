@@ -4,7 +4,8 @@ using System.Text;
 
 namespace SailClubClassLibrary.Interfaces
 {
-    internal interface IBoat
+    public interface IBoat
     {
+
     }
 }
