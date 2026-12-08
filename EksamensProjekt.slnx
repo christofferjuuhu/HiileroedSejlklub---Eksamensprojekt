@@ -1,5 +1,5 @@
 <Solution>
-  <Project Path="ClassLibrary/ClassLibrary.csproj" />
-  <Project Path="ClassLibraryTests/ClassLibraryTests.csproj" />
-  <Project Path="ConsoleApp/ConsoleApp.csproj" />
+  <Project Path="SailClubClassLibrary/SailClubClassLibrary.csproj" Id="0250a0c0-993c-4d4f-8aba-4777e4ea9dcc" />
+  <Project Path="SailClubClassLibraryTests/SailClubClassLibraryTests.csproj" Id="aeea384d-39ec-4d41-956c-c9a6c7a725a7" />
+  <Project Path="SailClubConsoleMenu/SailClubConsoleMenu.csproj" Id="ff36e1b3-acb1-40b1-8fe4-4c3a9f44dbc4" />
 </Solution>
