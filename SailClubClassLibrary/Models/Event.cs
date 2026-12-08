@@ -8,9 +8,9 @@ namespace ClassLibrary.Models
     public class Event : IEvent
     {
             #region Instance Fields;
-            DateTime _time;
-            DateTime _endDate;
-            string _description = "";
+            private DateTime _time;
+            private DateTime _endDate;
+            private string _description = "";
             #endregion
 
             public Event(DateTime time, DateTime endDate, string description)
