@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.Text;
 using SailClubClassLibrary.Interfaces;
 
-namespace ClassLibrary.Models
+namespace SailClubClassLibrary.Models
 {
     public class Event : IEvent
     {

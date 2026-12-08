@@ -1,10 +1,9 @@
 ﻿using SailClubClassLibrary.Interfaces;
-using SailClubClassLibrary.Models;
 using System;
 using System.Collections.Generic;
 using System.Text;
 
-namespace ClassLibrary.Models
+namespace SailClubClassLibrary.Models
 {
     public class Boat : IBoat
     {
