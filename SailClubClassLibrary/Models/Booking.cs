@@ -1,0 +1,26 @@
+using SailClubClassLibrary.Interfaces;
+using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace SailClubClassLibrary.Models
+{
+    public class Booking : IBooking
+    {
+        #region Instance Fields
+        private DateTime _time;
+        private string _destination;
+        private Member _bookingMember;
+        private Boat _boat;
+        #endregion
+        #region Constructor
+        public Booking(DateTime time, string destination, Member bookingMember, Boat boat)
+        {
+            _time = time;
+            _destination = destination;
+            _bookingMember = bookingMember;
+            _boat = boat;
+        }
+        #endregion
+    }
+}
