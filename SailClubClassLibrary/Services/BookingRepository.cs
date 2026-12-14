@@ -25,6 +25,16 @@ namespace SailClubClassLibrary.Services
             _bookings.Remove(oldBooking);
             _bookings.Add(b);
         }
+
+        public override string ToString()
+        {
+            string text = "";
+            foreach (IBooking b in _bookings)
+            {
+                text += b.ToString() + "\n";
+            }
+            return text;
+        }
     
     }
 }

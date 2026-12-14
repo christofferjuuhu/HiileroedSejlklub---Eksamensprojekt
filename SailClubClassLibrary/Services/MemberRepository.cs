@@ -1,5 +1,6 @@
-﻿using SailClubClassLibrary.Interfaces;
-using SailClubClassLibrary.Exceptions;
+﻿using SailClubClassLibrary.Exceptions;
+using SailClubClassLibrary.Interfaces;
+using SailClubClassLibrary.Models;
 using System;
 using System.Collections.Generic;
 using System.Text;
@@ -41,6 +42,17 @@ namespace SailClubClassLibrary.Services
         public void RemoveMember(IMember member)
         {
             _members.Remove(member);
+        }
+
+
+        public override string ToString()
+        {
+            string text = "";
+            foreach (IMember m in _members)
+            {
+                text += m.ToString() + "\n";
+            }
+            return text;
         }
 
         #endregion

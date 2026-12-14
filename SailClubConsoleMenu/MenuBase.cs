@@ -6,7 +6,6 @@ namespace SailClubConsoleMenu
 {
     public abstract class MenuBase
     {
-        //protected instance fields, to allow child classes to use them
         #region Instance Fields
         protected string _depthDescription="";
         #endregion

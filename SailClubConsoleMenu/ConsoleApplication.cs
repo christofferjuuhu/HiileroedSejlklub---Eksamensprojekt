@@ -15,6 +15,8 @@ namespace SailClubConsoleMenu
             //member menu
             List<ConsoleMenuItem> memberMenuItems = new List<ConsoleMenuItem>();
             memberMenuItems.Add(new ConsoleMenuItem("1", new MenuInstanceCreation("Opret Medlem", typeof(Member),MemberRepository.instance.AddMember), "Opret Medlem"));
+            memberMenuItems.Add(new ConsoleMenuItem("2", new MenuFunctionCall(() => Console.WriteLine(MemberRepository.instance)), "Display Medlemmer"));
+
             Menu memberMenu = new Menu(memberMenuItems, "Medlemmer");
 
             //boat menu
