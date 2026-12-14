@@ -4,22 +4,18 @@ using static System.Net.Mime.MediaTypeNames;
 
 namespace SailClubConsoleMenu
 {
-    public class Menu
+    public class Menu : MenuBase
     {
+
+        private List<ConsoleMenuItem> _menuItems;
+
         public Menu(List<ConsoleMenuItem> menuItems, string depthDescription)
         { 
-        _menuItems = menuItems;
+            _menuItems = menuItems;
             _depthDescription = depthDescription;
         }
-        private string _depthDescription;
-        private List<ConsoleMenuItem> _menuItems;
-        //= new List<ConsoleMenuItem>
-        //{ 
-        //new ConsoleMenuItem("t",()=>TestMenuItem(), "Test menu item?"),
-        //new ConsoleMenuItem("q",()=>QuitMenuItem(), "Afslut program")
-        //};
 
-        public void PrintMenu(string currentDepthDescription)
+        public override void PrintMenu(string currentDepthDescription)
         {
 
             Console.WriteLine(currentDepthDescription+_depthDescription);
@@ -32,17 +28,8 @@ namespace SailClubConsoleMenu
         }
 
 
-        public static string ReadUserInput()
-        {
-           string? input = Console.ReadLine();
-            if (input == null)
-            {
-                return ReadUserInput();
-            }
-
-            return input.ToLower();
-        }
-        public void RunMenu(string currentDepthDescription)
+       
+        public override void RunMenu(string currentDepthDescription)
         {
             bool quit = false;
             while (!quit)
@@ -55,7 +42,7 @@ namespace SailClubConsoleMenu
                 {
                     if (userInput == cmi.Input)
                     {
-                        cmi.MenuItemAction();
+                        cmi.Menu.RunMenu(currentDepthDescription);
                         break;
                     }
                 }

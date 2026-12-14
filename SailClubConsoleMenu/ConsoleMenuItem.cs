@@ -7,13 +7,13 @@ namespace SailClubConsoleMenu
     public class ConsoleMenuItem
     {
         public string Input { get; set; }
-        public Action MenuItemAction { get; set; }
+        public MenuBase Menu { get; set; }
         public string Description { get; set; }
 
-        public ConsoleMenuItem(string input, Action action, string description)
+        public ConsoleMenuItem(string input, MenuBase action, string description)
         {
             Input = input;
-            MenuItemAction = action;
+            Menu = action;
             Description = description;
         }
 
