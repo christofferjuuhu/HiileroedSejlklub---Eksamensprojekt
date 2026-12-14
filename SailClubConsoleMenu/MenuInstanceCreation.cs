@@ -13,7 +13,7 @@ namespace SailClubConsoleMenu
         private ParameterInfo[] _objectConstructorParameters;
         #endregion
 
-        public MenuInstanceCreation(string depthDescription, Type objectType, )
+        public MenuInstanceCreation(string depthDescription, Type objectType)
         {
             
             _depthDescription = depthDescription;
