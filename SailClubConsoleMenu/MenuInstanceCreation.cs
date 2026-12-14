@@ -7,12 +7,17 @@ namespace SailClubConsoleMenu
 {
     public class MenuInstanceCreation : MenuBase
     {
-        private ParameterInfo[] _objectConstructorParameters;
 
-        public MenuInstanceCreation(string depthDescription, Type objectType)
+        #region Instance Fields
+        // Constructor parameters of the object type we create.
+        private ParameterInfo[] _objectConstructorParameters;
+        #endregion
+
+        public MenuInstanceCreation(string depthDescription, Type objectType, )
         {
             
             _depthDescription = depthDescription;
+            //We recieve the type of the object and keep it for later to create them
             _objectConstructorParameters = objectType.GetConstructors().First().GetParameters();
 
         }
