@@ -2,6 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 using SailClubClassLibrary.Models;
+using SailClubClassLibrary.Services;
 namespace SailClubConsoleMenu
 {
     public static class ConsoleApplication
@@ -9,9 +10,11 @@ namespace SailClubConsoleMenu
         
         public static void RunConsoleApplication()
         {
+            MemberRepository mr = new MemberRepository();
+
             //member menu
             List<ConsoleMenuItem> memberMenuItems = new List<ConsoleMenuItem>();
-            memberMenuItems.Add(new ConsoleMenuItem("1", new MenuInstanceCreation("Opret Medlem", typeof(Member)), "Opret Medlem"));
+            memberMenuItems.Add(new ConsoleMenuItem("1", new MenuInstanceCreation("Opret Medlem", typeof(Member),MemberRepository.instance.AddMember), "Opret Medlem"));
             Menu memberMenu = new Menu(memberMenuItems, "Medlemmer");
 
             //boat menu

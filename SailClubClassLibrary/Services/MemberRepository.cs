@@ -8,6 +8,8 @@ namespace SailClubClassLibrary.Services
 {
     public class MemberRepository : IMemberRepository
     {
+        public static MemberRepository instance = null;
+
         #region Instance Fields
         private List<IMember> _members = new List<IMember>();
         #endregion
@@ -17,6 +19,10 @@ namespace SailClubClassLibrary.Services
         #endregion
 
         #region Methods
+        public MemberRepository() {
+            if (instance == null) { instance = this; }
+        }
+
         public void AddMember(IMember member)
         {
             foreach (IMember m in _members)
