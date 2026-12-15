@@ -30,6 +30,12 @@ namespace SailClubClassLibrary.Models
             _motorDescription = motorDescription;
             _boatLog = new List<BoatLogItem>();
         }
+
+
+        public override string ToString()
+        {
+            return $"Båd: {_name}, Model: {_boatModel} plus mere hehe";
+        }
         #endregion
     }
 }
