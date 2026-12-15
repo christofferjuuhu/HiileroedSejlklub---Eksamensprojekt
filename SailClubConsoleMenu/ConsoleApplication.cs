@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Text;
+using System.Threading.Channels;
 using SailClubClassLibrary.Models;
 using SailClubClassLibrary.Services;
 namespace SailClubConsoleMenu
@@ -11,15 +12,22 @@ namespace SailClubConsoleMenu
         public static void RunConsoleApplication()
         {
             MemberRepository mr = new MemberRepository();
+            //boat repo
+            //events
+            //..
 
+            /////////////////////////////////////////////////////////////////////////
             //member menu
             List<ConsoleMenuItem> memberMenuItems = new List<ConsoleMenuItem>();
-            memberMenuItems.Add(new ConsoleMenuItem("1", new MenuInstanceCreation("Opret Medlem", typeof(Member),MemberRepository.instance.AddMember), "Opret Medlem"));
+            memberMenuItems.Add(new ConsoleMenuItem("1", new MenuInstanceCreation("Opret medlem", typeof(Member),MemberRepository.instance.AddMember), "Opret Medlem"));
             memberMenuItems.Add(new ConsoleMenuItem("2", new MenuFunctionCall(() => Console.WriteLine(MemberRepository.instance)), "Display Medlemmer"));
             Menu memberMenu = new Menu(memberMenuItems, "Medlemmer");
 
             //boat menu
             List<ConsoleMenuItem> boatMenuItems = new List<ConsoleMenuItem>();
+            var boatCreationMenu = new MenuInstanceCreation("Opret båd", typeof(Boat), () => Console.WriteLine());
+            var boatConsoleMenuItem = new ConsoleMenuItem("1", boatCreationMenu, "Opret båd");
+            boatMenuItems.Add(boatConsoleMenuItem);
             Menu boatMenu = new Menu(boatMenuItems, "Både");
 
             //main menu

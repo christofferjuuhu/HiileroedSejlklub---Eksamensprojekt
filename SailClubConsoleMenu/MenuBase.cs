@@ -7,13 +7,13 @@ namespace SailClubConsoleMenu
     public abstract class MenuBase
     {
         #region Instance Fields
-        protected string _depthDescription="";
+        protected string _menuName="";
         #endregion
 
 
         #region Methods
-        public abstract void RunMenu(string currentDepthDescription);
-        public abstract void PrintMenu(string currentDepthDescription);
+        public abstract void RunMenu(string menuName);
+        public abstract void PrintMenu(string menuName);
 
        
 

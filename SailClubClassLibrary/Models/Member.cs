@@ -5,14 +5,15 @@ namespace SailClubClassLibrary.Models
 {
     public class Member : IMember
     {
+        #region Static fields
         static int memberIdsCounter = 0;
+        #endregion
 
         #region Instance Fields
         private string _name;
         private string _phoneNumber;
         private string _emailAddress;
         private int _id;
-
         private bool _isAdmin;
 
         #endregion
@@ -40,6 +41,16 @@ namespace SailClubClassLibrary.Models
             _phoneNumber = phoneNumber;
             _emailAddress = emailAddress;
             _isAdmin = isAdmin;
+        }
+
+
+        public override string ToString()
+        {
+            if (IsAdmin)
+            {
+             return $"Medlem (Admin): {Name}, Telefon: {PhoneNumber}, Email: {EmailAddress}, Medlems-ID: {Id}";
+            }
+            return $"Medlem: {Name}, Telefon: {PhoneNumber}, Email: {EmailAddress}, Medlems-ID: {Id}";
         }
 
         #endregion

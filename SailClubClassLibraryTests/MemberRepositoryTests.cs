@@ -15,9 +15,9 @@ namespace SailClubClassLibraryTests
             Assert.AreEqual(1, mr.Count);
 
             Assert.ThrowsExactly<DuplicateMemberException>
-                (
+             (
                 ()=>mr.AddMember(new Member("test", "13245", "test@test.test", false))
-                );
+             );
         }
     }
 }

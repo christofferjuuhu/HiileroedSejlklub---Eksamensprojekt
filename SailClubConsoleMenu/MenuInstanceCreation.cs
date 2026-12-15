@@ -15,37 +15,42 @@ namespace SailClubConsoleMenu
         private Delegate _repositoryAddMethod;
         #endregion
 
-        public MenuInstanceCreation(string depthDescription, Type objectType, Delegate repositoryAddMethod)
+        public MenuInstanceCreation(string menuName, Type objectType, Delegate repositoryAddMethod)
         {
-            _depthDescription = depthDescription;
+            _menuName = menuName;
             _objectType = objectType;
             _repositoryAddMethod = repositoryAddMethod;
 
         }
 
 
-        public override void PrintMenu(string depthDescription)
+        public override void PrintMenu(string menuName)
         {
 
-            Console.WriteLine(depthDescription);
+            Console.WriteLine(menuName);
             
             Console.WriteLine("q for at anullere");
             Console.WriteLine("---------------------------------------------");
         }
 
-        public override void RunMenu(string currentDepthDescription)
+        public override void RunMenu(string currentMenu)
         {
-            string localDepthDescription = currentDepthDescription +" > "+ _depthDescription;
+            string localMenuName = currentMenu +" > "+ _menuName;
+
+            //get constructor, find its parameters
             var constructorParameters = ReflectionMethods.GetConstructorOfClass(_objectType).GetParameters();
             int fieldsCount = constructorParameters.Length;
-            object?[] instanceData = new object?[fieldsCount];
+            object[] instanceData = new object[fieldsCount];
+            
+            //set a flag to keep track if the user wants to quit
+            //and count how many parameters we have filled in so far
             int fieldsFilledOut = 0;
             bool quit = false;
 
             while (!quit && fieldsFilledOut<fieldsCount)
             {
                 Console.Clear();
-                PrintMenu(localDepthDescription);
+                PrintMenu(localMenuName);
 
                 Type fieldType = constructorParameters[fieldsFilledOut].ParameterType;
 
@@ -110,8 +115,8 @@ namespace SailClubConsoleMenu
 
                 Console.Clear();
 
-
             }
+
             if (!quit)
             {
                 ObjectFactory.CreateInstance(_objectType, _repositoryAddMethod, instanceData);

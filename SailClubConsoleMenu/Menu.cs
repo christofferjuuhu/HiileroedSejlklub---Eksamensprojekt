@@ -9,10 +9,10 @@ namespace SailClubConsoleMenu
 
         private List<ConsoleMenuItem> _menuItems;
 
-        public Menu(List<ConsoleMenuItem> menuItems, string depthDescription)
+        public Menu(List<ConsoleMenuItem> menuItems, string menuName)
         { 
             _menuItems = menuItems;
-            _depthDescription = depthDescription;
+            _menuName = menuName;
         }
 
         public override void PrintMenu(string depthDescription)
@@ -29,13 +29,13 @@ namespace SailClubConsoleMenu
 
 
        
-        public override void RunMenu(string currentDepthDescription)
+        public override void RunMenu(string currentMenu)
         {
-            string localDepthDescription = currentDepthDescription  + " > " + _depthDescription;
+            string localMenuName = currentMenu  + " > " + _menuName;
             bool quit = false;
             while (!quit)
             {
-                PrintMenu(localDepthDescription);
+                PrintMenu(localMenuName);
                 string userInput = ReadUserInput();
                 Console.Clear();
 
@@ -43,7 +43,7 @@ namespace SailClubConsoleMenu
                 {
                     if (userInput == cmi.Input)
                     {
-                        cmi.Menu.RunMenu(localDepthDescription);
+                        cmi.Menu.RunMenu(localMenuName);
                         break;
                     }
                 }
