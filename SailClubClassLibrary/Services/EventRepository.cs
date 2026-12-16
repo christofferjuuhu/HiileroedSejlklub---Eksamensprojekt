@@ -11,6 +11,8 @@ namespace SailClubClassLibrary.Services
         private List<IEvent> _events = new List<IEvent>();
         #endregion
 
+        #region Methods
+
         public void AddEvent(IEvent ievent)
         {
             _events.Add(ievent);
@@ -30,6 +32,18 @@ namespace SailClubClassLibrary.Services
         {
             ievent.SignUpMember(member);
         }
+
+        public override string ToString()
+        {
+            string text = "";
+            foreach (IEvent e in _events)
+            {
+                text += e.ToString() + "\n";
+            }
+            return text;
+        }
+
+        #endregion
     }
 
 }

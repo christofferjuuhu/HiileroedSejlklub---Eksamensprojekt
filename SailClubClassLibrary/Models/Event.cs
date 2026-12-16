@@ -52,6 +52,11 @@ namespace SailClubClassLibrary.Models
             
         }
 
+
+        public override string ToString()
+        {
+            return $"Begivenhed: {Title}: {Description}. Start: {StartTime} Slut: {EndTime}";
+        }
         #endregion
     }
 }
