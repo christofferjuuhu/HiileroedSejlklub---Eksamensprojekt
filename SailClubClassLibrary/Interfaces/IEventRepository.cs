@@ -10,6 +10,8 @@ namespace SailClubClassLibrary.Interfaces
         public void AddEvent(IEvent ievent);
         public void SignUpForEvent(IMember member, IEvent ievent);
         public void DeleteEvent(IEvent ievent);
+
+        public List<IEvent> GetAllEvents();
         #endregion
     }
 }

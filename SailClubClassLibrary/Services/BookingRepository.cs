@@ -10,6 +10,9 @@ namespace SailClubClassLibrary.Services
         #region Instance Fields
         private List<IBooking> _bookings = new List<IBooking>();
         #endregion
+
+
+        #region Methods
         public void CreateBooking(DateTime timeAndDay, IBoat boat)
         {
             Booking b = new Booking(timeAndDay, "", null, (Boat)boat);
@@ -35,6 +38,6 @@ namespace SailClubClassLibrary.Services
             }
             return text;
         }
-    
+        #endregion
     }
 }

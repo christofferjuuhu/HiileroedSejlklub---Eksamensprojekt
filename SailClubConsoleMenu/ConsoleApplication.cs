@@ -29,6 +29,7 @@ namespace SailClubConsoleMenu
             var boatCreationMenu = new MenuInstanceCreation("Opret båd", typeof(Boat), br.AddBoat);
             var boatConsoleMenuItem = new ConsoleMenuItem("1", boatCreationMenu, "Opret båd");
             boatMenuItems.Add(boatConsoleMenuItem);
+            boatMenuItems.Add(new ConsoleMenuItem("2", new MenuFunctionCall(() => Console.WriteLine(br)), "Display både"));
             Menu boatMenu = new Menu(boatMenuItems, "Både");
 
             //main menu
