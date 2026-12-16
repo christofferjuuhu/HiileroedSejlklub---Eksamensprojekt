@@ -41,10 +41,6 @@ namespace SailClubClassLibrary.Services
             _bookings.Add(b);
         }
 
-        public void CreateBooking(DateTime timeAndDay, IBoat boat)
-        {
-            throw new NotImplementedException();
-        }
         #endregion
     }
 }
