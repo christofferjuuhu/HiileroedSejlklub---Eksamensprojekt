@@ -10,8 +10,6 @@ namespace SailClubClassLibrary.Services
         #region Instance Fields
         private List<IBooking> _bookings = new List<IBooking>();
         #endregion
-
-
         #region Methods
         public void CreateBooking(DateTime timeAndDay, IBoat boat)
         {
@@ -27,16 +25,6 @@ namespace SailClubClassLibrary.Services
             Booking b = new Booking(newTimeAndDay, "", null, (Boat)newBoat);
             _bookings.Remove(oldBooking);
             _bookings.Add(b);
-        }
-
-        public override string ToString()
-        {
-            string text = "";
-            foreach (IBooking b in _bookings)
-            {
-                text += b.ToString() + "\n";
-            }
-            return text;
         }
         #endregion
     }
