@@ -19,7 +19,7 @@ namespace SailClubClassLibrary.Models
 
         public DateTime StartTime { get { return _date; } set { _date = value; } }
         public DateTime EndTime { get { return _endDate; } set { _endDate = value; } }
-        public string Description { get { return _description; } set {_description = value; } }
+        public string Description { get { return _description; } set { _description = value; } }
         public string Title { get { return _title; } set { _title = value; } }
 
         #endregion
