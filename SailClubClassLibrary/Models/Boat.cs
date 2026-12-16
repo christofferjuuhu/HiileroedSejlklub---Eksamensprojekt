@@ -10,7 +10,7 @@ namespace SailClubClassLibrary.Models
         #region Instance fields
         private string _name;
         private string _boatModel;
-        private int _sailNumber;
+        private string _sailNumber;
         private int _height;
         private int _width;
         private int _depth;
@@ -18,8 +18,8 @@ namespace SailClubClassLibrary.Models
         private List<BoatLogItem> _boatLog;
         #endregion
 
-        #region Mehods
-        public Boat(string name, string boatModel,int sailNumber, int height, int width,int depth ,string motorDescription)
+        #region Constructor
+        public Boat(string name, string boatModel,string sailNumber, int height, int width,int depth ,string motorDescription)
         {
             _name = name;
             _boatModel = boatModel;
@@ -30,11 +30,11 @@ namespace SailClubClassLibrary.Models
             _motorDescription = motorDescription;
             _boatLog = new List<BoatLogItem>();
         }
-
-
+        #endregion
+        #region Methods
         public override string ToString()
         {
-            return $"Båd: {_name}, Model: {_boatModel} plus mere hehe";
+            return $"Båd: {_name}, Model: {_boatModel}, Sejlnummer: {_sailNumber}, Dimensioner H x B x D: {_height} x {_width} x {_depth}cm, Motortype {_motorDescription}";
         }
         #endregion
     }
