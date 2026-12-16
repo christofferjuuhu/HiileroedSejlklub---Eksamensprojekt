@@ -11,9 +11,21 @@ namespace SailClubClassLibrary.Services
         private List<IBooking> _bookings = new List<IBooking>();
         #endregion
         #region Methods
-        public void CreateBooking(DateTime timeAndDay, IBoat boat)
+        public void CreateBooking(DateTime timeAndDay, IBoat boat, string destination, IMember bookingMember)
         {
-            Booking b = new Booking(timeAndDay, "", null, (Boat)boat);
+            Booking b = new Booking(timeAndDay, destination, bookingMember, boat);
+            foreach (IBooking booking in _bookings)
+            {
+                if (booking.BookedBoat == boat)
+                {
+                    if(false)
+                    { 
+                    
+                    }
+                }
+
+            }
+
             _bookings.Add(b);
         }
         public void DeleteBooking(IBooking booking)
@@ -25,6 +37,11 @@ namespace SailClubClassLibrary.Services
             Booking b = new Booking(newTimeAndDay, "", null, (Boat)newBoat);
             _bookings.Remove(oldBooking);
             _bookings.Add(b);
+        }
+
+        public void CreateBooking(DateTime timeAndDay, IBoat boat)
+        {
+            throw new NotImplementedException();
         }
         #endregion
     }
