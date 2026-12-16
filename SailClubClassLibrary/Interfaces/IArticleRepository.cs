@@ -9,7 +9,7 @@ namespace SailClubClassLibrary.Interfaces
         #region Methods
         public void AddArticle(IArticle article);
         public void RemoveArticle(IArticle article);
-        public void UpdateArticle(IArticle article);
+        public void UpdateArticle(IArticle oldArticle, IArticle newArticle);
         #endregion
     }
 }
