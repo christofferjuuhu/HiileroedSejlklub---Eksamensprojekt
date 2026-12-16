@@ -21,6 +21,8 @@ namespace SailClubClassLibrary.Models
             _bookingMember = bookingMember;
             _boat = boat;
         }
+
+        public IBoat BookedBoat { get { return _boat; } set { _boat = value; } }
         #endregion
     }
 }
