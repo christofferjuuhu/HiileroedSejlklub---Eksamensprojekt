@@ -1,5 +1,4 @@
 <Solution>
   <Folder Name="/NewFolder1/" />
   <Project Path="EksamensProjekt.csproj" />
-  <Project Path="SailClubConsoleApp_Casper/SailClubConsoleApp_Casper.csproj" />
 </Solution>

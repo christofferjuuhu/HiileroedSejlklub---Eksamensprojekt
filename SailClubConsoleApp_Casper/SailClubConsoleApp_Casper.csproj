@@ -7,4 +7,7 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+<ItemGroup>
+	<ProjectReference Include="..\SailClubClassLibrary\SailClubClassLibrary.csproj" />
+</ItemGroup>
 </Project>
