@@ -1,19 +1,22 @@
-﻿using System;
+﻿using SailClubConsoleMenu.Helpers;
+using SailClubClassLibrary.Models;
+using SailClubClassLibrary.Services;
+using SailClubConsoleMenu.MenuModels;
+using System;
 using System.Collections.Generic;
 using System.Text;
 using System.Threading.Channels;
-using SailClubConsoleMenu.MenuModels;
-using SailClubClassLibrary.Models;
-using SailClubClassLibrary.Services;
 namespace SailClubConsoleMenu
 {
     public static class ConsoleApplication
     {
-        
+        public static Member currentUser = null;
         public static void RunConsoleApplication()
         {
             //repositories
             MemberRepository memberRepo = new MemberRepository();
+            memberRepo.AddMember(new Member("Poul", "123123123", "Poul@Poul.dk", true));
+
             BoatRepository boatRepo = new BoatRepository();
             BookingRepository bookingRepo = new BookingRepository();
 
@@ -47,6 +50,11 @@ namespace SailClubConsoleMenu
 
             MenuSubmenus mainMenu = new MenuSubmenus(mainMenuInputMapping, "Vælg Menu");
 
+            currentUser = (Member)ConsoleApplicationHelpers.ChooseMember(memberRepo);
+            if (currentUser == null)
+            {
+                throw new Exception("error, Chosen member is null");
+            }
             mainMenu.RunMenu("");
         }
     }

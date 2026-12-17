@@ -1,4 +1,4 @@
-﻿using EksamensProjekt.SailClubConsoleMenu.Helpers;
+﻿using SailClubConsoleMenu.Helpers;
 using Microsoft.VisualBasic.FileIO;
 using SailClubConsoleMenu;
 using SailClubConsoleMenu.Helpers;

@@ -1,7 +1,4 @@
 <Solution>
-  <Folder Name="/NewFolder1/" />
-  <Project Path="EksamensProjekt.csproj" />
-  <Project Path="SailClubConsoleMenu/SailClubConsoleMenu.csproj">
-    <Build Solution="Release|*" Project="false" />
-  </Project>
+  <Project Path="SailClubClassLibrary/SailClubClassLibrary.csproj" />
+  <Project Path="SailClubConsoleMenu/SailClubConsoleMenu.csproj" />
 </Solution>

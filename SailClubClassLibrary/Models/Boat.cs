@@ -30,7 +30,7 @@ namespace SailClubClassLibrary.Models
         #region Methods
         public override string ToString()
         {
-            return $"Båd: {_name}, Model: {_boatModel}, Sejlnummer: {_sailNumber}, Dimensioner H x B x D: {_height} x {_width} x {_depth}cm, Motortype {_motorDescription}";
+            return $"Båd: {_name}, Model: {_boatModel}, Dimensioner H x B x D: {_height} x {_width} x {_depth}cm";
         }
         #endregion
     }
