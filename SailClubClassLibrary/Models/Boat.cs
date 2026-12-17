@@ -32,6 +32,23 @@ namespace SailClubClassLibrary.Models
         {
             return $"Båd: {_name}, Model: {_boatModel}, Dimensioner H x B x D: {_height} x {_width} x {_depth}cm";
         }
+
+
+        public void CreateBoatLogItem(string text, IMember creator)
+        {
+            BoatLogItem bli = new BoatLogItem(DateTime.Now, text, creator);
+            _boatLog.Add(bli);
+        }
+
+        public void DeleteBoatLogItem(BoatLogItem item)
+        {
+            _boatLog.Remove(item);
+        }
+
+        public List<BoatLogItem> GetAllLogItems()
+        {
+            return _boatLog;
+        }
         #endregion
     }
 }

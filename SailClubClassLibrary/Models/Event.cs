@@ -52,10 +52,9 @@ namespace SailClubClassLibrary.Models
             
         }
 
-
         public override string ToString()
         {
-            return $"Begivenhed: {Title}: {Description}. Start: {StartTime} Slut: {EndTime}";
+            return $"Begivenhed: {Title}: {Description}. Start: {StartTime} Slut: {EndTime} Antal deltagere: {_participants.Count}";
         }
         #endregion
     }
