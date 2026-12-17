@@ -9,6 +9,8 @@ namespace SailClubClassLibrary.Interfaces
         #region Methods
         public void AddMember(IMember member);
         public void RemoveMember(IMember member);
+
+        public List<IMember> GetAllMembers();
         #endregion
     }
 }

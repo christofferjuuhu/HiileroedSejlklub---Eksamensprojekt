@@ -12,7 +12,7 @@ namespace SailClubClassLibrary.Services
         public static MemberRepository? instance = null;
 
         #region Instance Fields
-        private List<IMember> _members = new List<IMember>();
+        private Dictionary<int,IMember> _members = new Dictionary<int, IMember>();
         #endregion
 
         #region Properties
@@ -27,29 +27,31 @@ namespace SailClubClassLibrary.Services
 
         public void AddMember(IMember member)
         {
-            foreach (IMember m in _members)
+            if (!_members.ContainsKey(member.Id))
             {
-                if (m.Name == member.Name &&
-                    m.EmailAddress == member.EmailAddress &&
-                    m.PhoneNumber == member.PhoneNumber
-                    )
-                {
-                    throw new DuplicateMemberException("Member attempted to be added is a duplicate");
-                }
+                _members.Add(member.Id, member);
             }
-            _members.Add(member);
+            else
+            {
+                throw new DuplicateMemberException("Member attempted to be added is a duplicate");
+            }
+
         }
 
         public void RemoveMember(IMember member)
         {
-            _members.Remove(member);
+            _members.Remove(member.Id);
         }
 
+        public List<IMember> GetAllMembers()
+        {
+            return _members.Values.ToList();
+        }
 
         public override string ToString()
         {
             string text = "";
-            foreach (IMember m in _members)
+            foreach (IMember m in _members.Values)
             {
                 text += m.ToString() + "\n";
             }
