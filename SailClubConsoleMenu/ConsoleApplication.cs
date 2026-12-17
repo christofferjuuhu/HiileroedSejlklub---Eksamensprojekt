@@ -2,6 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 using System.Threading.Channels;
+using SailClubConsoleMenu.MenuModels;
 using SailClubClassLibrary.Models;
 using SailClubClassLibrary.Services;
 namespace SailClubConsoleMenu
@@ -11,32 +12,35 @@ namespace SailClubConsoleMenu
         
         public static void RunConsoleApplication()
         {
-            MemberRepository mr = new MemberRepository();
-            BoatRepository br = new BoatRepository();
-            //boat repo
-            //events
-            //..
+            //repositories
+            MemberRepository memberRepo = new MemberRepository();
+            BoatRepository boatRepo = new BoatRepository();
+            BookingRepository bookingRepo = new BookingRepository();
 
             /////////////////////////////////////////////////////////////////////////
             //member menu
-            List<ConsoleMenuItem> memberMenuItems = new List<ConsoleMenuItem>();
-            memberMenuItems.Add(new ConsoleMenuItem("1", new MenuInstanceCreation("Opret medlem", typeof(Member),mr.AddMember), "Opret Medlem"));
-            memberMenuItems.Add(new ConsoleMenuItem("2", new MenuFunctionCall(() => Console.WriteLine(MemberRepository.instance)), "Display Medlemmer"));
-            Menu memberMenu = new Menu(memberMenuItems, "Medlemmer");
+            
 
             //boat menu
-            List<ConsoleMenuItem> boatMenuItems = new List<ConsoleMenuItem>();
-            var boatCreationMenu = new MenuInstanceCreation("Opret båd", typeof(Boat), br.AddBoat);
-            var boatConsoleMenuItem = new ConsoleMenuItem("1", boatCreationMenu, "Opret båd");
-            boatMenuItems.Add(boatConsoleMenuItem);
-            boatMenuItems.Add(new ConsoleMenuItem("2", new MenuFunctionCall(() => Console.WriteLine(br)), "Display både"));
-            Menu boatMenu = new Menu(boatMenuItems, "Både");
+            MenuInstanceCreation boatCreationMenu = new MenuInstanceCreation(typeof(Boat), boatRepo.AddBoat, "Opret båd");
+            MenuInstanceDeletion boatDeletionMenu = new MenuInstanceDeletion(typeof(Boat), boatRepo.DeleteBoat, boatRepo.GetAllBoats, "Slet båd");
+            Dictionary<string, MenuBase> boatMenuInputMapping = new Dictionary<string, MenuBase> {
+                {"1",boatCreationMenu},
+                {"2",boatDeletionMenu}
+                };
+            MenuSubmenus boatMenu = new MenuSubmenus(boatMenuInputMapping, "Både");
+
+
 
             //main menu
-            List<ConsoleMenuItem> mainMenuItems = new List<ConsoleMenuItem>();
-            mainMenuItems.Add(new ConsoleMenuItem("1", memberMenu, "Medlemmer"));
-            mainMenuItems.Add(new ConsoleMenuItem("2", boatMenu, "Både"));
-            Menu mainMenu = new Menu(mainMenuItems, "Hovedmenu");
+            Dictionary<string, MenuBase> mainMenuInputMapping = new Dictionary<string, MenuBase> {
+                {"1",boatMenu }
+                };
+
+            MenuSubmenus mainMenu = new MenuSubmenus(mainMenuInputMapping, "Hovedmenu");
+
+
+
 
             mainMenu.RunMenu("");
         }

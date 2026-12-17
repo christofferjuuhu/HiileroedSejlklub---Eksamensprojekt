@@ -1,11 +1,12 @@
 ﻿using Microsoft.VisualBasic.FileIO;
+using SailClubConsoleMenu;
 using SailClubConsoleMenu.Helpers;
 using System;
 using System.Collections.Generic;
 using System.Reflection;
 using System.Text;
 
-namespace SailClubConsoleMenu
+namespace SailClubConsoleMenu.MenuModels
 {
     public class MenuInstanceCreation : MenuBase
     {
@@ -15,27 +16,26 @@ namespace SailClubConsoleMenu
         private Delegate _repositoryAddMethod;
         #endregion
 
-        public MenuInstanceCreation(string menuName, Type objectType, Delegate repositoryAddMethod)
+        public MenuInstanceCreation(Type objectType, Delegate repositoryAddMethod, string menuName) : base(menuName)
         {
-            _menuName = menuName;
             _objectType = objectType;
             _repositoryAddMethod = repositoryAddMethod;
 
         }
 
 
-        public override void PrintMenu(string menuName)
+        public override void PrintMenu(string header)
         {
 
-            Console.WriteLine(menuName);
+            Console.WriteLine(header);
             
             Console.WriteLine("q for at anullere");
             Console.WriteLine("---------------------------------------------");
         }
 
-        public override void RunMenu(string currentMenu)
+        public override void RunMenu(string header)
         {
-            string localMenuName = currentMenu +" > "+ _menuName;
+            string localheader = header + " > "+ _menuName;
 
             //get constructor, find its parameters
             var constructorParameters = ReflectionMethods.GetConstructorOfClass(_objectType).GetParameters();
@@ -50,7 +50,7 @@ namespace SailClubConsoleMenu
             while (!quit && fieldsFilledOut<fieldsCount)
             {
                 Console.Clear();
-                PrintMenu(localMenuName);
+                PrintMenu(localheader);
 
                 Type fieldType = constructorParameters[fieldsFilledOut].ParameterType;
 

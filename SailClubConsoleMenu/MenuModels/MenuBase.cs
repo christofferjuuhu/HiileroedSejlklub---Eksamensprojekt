@@ -2,18 +2,28 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace SailClubConsoleMenu
+namespace SailClubConsoleMenu.MenuModels
 {
     public abstract class MenuBase
     {
         #region Instance Fields
-        protected string _menuName="";
+        protected string _menuName;
+        #endregion
+
+        #region Properties
+        public string MenuName { get { return _menuName; } }
         #endregion
 
 
         #region Methods
-        public abstract void RunMenu(string menuName);
-        public abstract void PrintMenu(string menuName);
+        public MenuBase(string menuName)
+        { 
+        _menuName = menuName;
+        }
+
+
+        public abstract void RunMenu(string header);
+        public abstract void PrintMenu(string header);
 
        
 
