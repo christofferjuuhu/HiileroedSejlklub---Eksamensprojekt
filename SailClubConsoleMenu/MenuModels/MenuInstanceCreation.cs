@@ -1,4 +1,5 @@
-﻿using Microsoft.VisualBasic.FileIO;
+﻿using EksamensProjekt.SailClubConsoleMenu.Helpers;
+using Microsoft.VisualBasic.FileIO;
 using SailClubConsoleMenu;
 using SailClubConsoleMenu.Helpers;
 using System;
@@ -53,10 +54,10 @@ namespace SailClubConsoleMenu.MenuModels
                 PrintMenu(localheader);
 
                 Type fieldType = constructorParameters[fieldsFilledOut].ParameterType;
-
+                string variableName = ConsoleApplicationHelpers.ParsePropertyNameIntoReadAble(constructorParameters[fieldsFilledOut].Name);
                 if (fieldType == typeof(int))
                 {
-                    Console.WriteLine($"Indtast {constructorParameters[fieldsFilledOut].Name}");
+                    Console.WriteLine($"Indtast {variableName}");
                     string? userInput = ReadUserInput();
                     int val;
                     if (int.TryParse(userInput, out val))
@@ -74,7 +75,7 @@ namespace SailClubConsoleMenu.MenuModels
 
                 if (fieldType == typeof(string))
                 {
-                    Console.WriteLine($"Indtast {constructorParameters[fieldsFilledOut].Name}");
+                    Console.WriteLine($"Indtast {variableName}");
                     string? userInput = ReadUserInput();
                     if (userInput == "q")
                     {
@@ -89,7 +90,7 @@ namespace SailClubConsoleMenu.MenuModels
 
                 if (fieldType == typeof(bool))
                 {
-                    Console.WriteLine($"Indtast (y/n) for {constructorParameters[fieldsFilledOut].Name}");
+                    Console.WriteLine($"Indtast (Ja: y eller Nej: n) for {variableName}");
                     string? userInput = ReadUserInput();
                     if (userInput == "y")
                     {

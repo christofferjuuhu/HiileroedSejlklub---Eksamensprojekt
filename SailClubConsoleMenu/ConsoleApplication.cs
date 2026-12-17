@@ -32,15 +32,20 @@ namespace SailClubConsoleMenu
 
 
 
-            //main menu
-            Dictionary<string, MenuBase> mainMenuInputMapping = new Dictionary<string, MenuBase> {
+            //main menu (admin)
+            Dictionary<string, MenuBase> adminMenuInputMapping = new Dictionary<string, MenuBase> {
                 {"1",boatMenu }
                 };
 
-            MenuSubmenus mainMenu = new MenuSubmenus(mainMenuInputMapping, "Hovedmenu");
+            MenuSubmenus adminMenu = new MenuSubmenus(adminMenuInputMapping, "Hoved Menu (Admin)");
 
 
 
+            Dictionary<string, MenuBase> mainMenuInputMapping = new Dictionary<string, MenuBase> {
+                {"1",adminMenu }
+                };
+
+            MenuSubmenus mainMenu = new MenuSubmenus(mainMenuInputMapping, "Vælg Menu");
 
             mainMenu.RunMenu("");
         }

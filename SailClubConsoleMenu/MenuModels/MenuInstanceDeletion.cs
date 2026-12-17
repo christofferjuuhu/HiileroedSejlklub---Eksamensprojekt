@@ -26,7 +26,7 @@ namespace SailClubConsoleMenu.MenuModels
         {
             Console.WriteLine(header);
 
-            Console.WriteLine("q for at anullere");
+            Console.WriteLine("Indtast nummer for at slette båd. q for at anullere");
             Console.WriteLine("---------------------------------------------");
         }
 
@@ -51,6 +51,8 @@ namespace SailClubConsoleMenu.MenuModels
                 Console.Clear();
                 PrintMenu(localheader);
                 
+                Console.WriteLine($"Side {page+1} af {(objectCount/ OBJECTS_PER_PAGE)+1}, næste side: e, forrige side: w");
+                Console.WriteLine("---------------------------------------------");
                 for (int i =0; i < OBJECTS_PER_PAGE-1; i++)
                 {
                     if (i+OBJECTS_PER_PAGE*page < objectCount)
@@ -74,6 +76,25 @@ namespace SailClubConsoleMenu.MenuModels
                             _repositoryDeletionMethod.DynamicInvoke(obj);
                             quit = true;
                         }
+                    }
+                }
+
+
+                if (userInput == "w")
+                {
+                    page-=1;
+                    if (page < 0)
+                    {
+                        page = 0;
+                    }
+                }
+
+                if (userInput == "e")
+                {
+                    page += 1;
+                    if (page*OBJECTS_PER_PAGE > objectCount)
+                    {
+                        page -= 1;
                     }
                 }
 
